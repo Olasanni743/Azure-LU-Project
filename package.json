@@ -1,0 +1,13 @@
+{
+  "name": "retailbot-webapp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1",
+    "node-fetch": "^3.3.2"
+  }
+}
